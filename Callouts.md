@@ -8,4 +8,4 @@ These callouts are identified by icons.
 - **Warning**: *exclamation triangle*
 - **Caution**: *hand*
 
-See [examples](https://www.powerium.io/blog/1805f284-f8a4-80b2-a4fa-d7668f904c2d) on powerium.io.
+See some [examples](https://www.powerium.io/blog/1805f284-f8a4-80b2-a4fa-d7668f904c2d) on powerium.io.
