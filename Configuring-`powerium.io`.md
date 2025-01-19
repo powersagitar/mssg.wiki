@@ -1,6 +1,4 @@
-# Configuring `powerium.io`
-
-## Creating a Notion Integration
+# Creating a Notion Integration
 
 The site relies on a Notion integration to fetch data.
 
@@ -32,7 +30,7 @@ To create one:
 
 ![image](https://github.com/user-attachments/assets/1fd3600e-88a7-435e-a426-2b6e91f9bca3)
 
-## Setting Up the Blog Database
+# Setting Up the Blog Database
 
 > [!TIP]
 > Properties names are **case-sensitive**.
@@ -52,14 +50,14 @@ Install the integration to the database.
 
 See [Add connections to pages](https://www.notion.so/help/add-and-manage-connections-with-the-api#add-connections-to-pages).
 
-## Configuring the Site
+# Configuring the Site
 
 > [!TIP]
 > Existing configurations are for [powerium.io](https://www.powerium.io). Please adjust the entries accordingly.
 
 Configuration files are stored in [`config`](https://github.com/powersagitar/powerium.io/tree/main/config) and [`next.config.mjs`](https://github.com/powersagitar/powerium.io/tree/main/next.config.mjs).
 
-### `config/notion.ts`
+## `config/notion.ts`
 
 | Key | Description |
 | :-- | :-- |
@@ -68,7 +66,7 @@ Configuration files are stored in [`config`](https://github.com/powersagitar/pow
 | `cacheTtl` | Time-to-live of the cache in seconds. Database queries are cached. |
 | `customPages?` | Arbitrary pages you want to publicize. They will show up in the nav bar. Make sure the integration is installed to these pages as well.  |
 
-### `config/site.ts`
+## `config/site.ts`
 
 | Key | Description |
 | :-- | :-- |
@@ -81,6 +79,6 @@ Configuration files are stored in [`config`](https://github.com/powersagitar/pow
 | `metadata.icons?` | Favicon of the site. See [Metadata Fields](https://nextjs.org/docs/app/api-reference/functions/generate-metadata#icons).
 | `githubRepository?` | GitHub repository where the source of the site resides in. |
 
-### Generating a Favicon
+## Generating a Favicon
 
 See [RealFaviconGenerator](https://realfavicongenerator.net/favicon-generator/nextjs).
